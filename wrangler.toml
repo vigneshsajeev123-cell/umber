@@ -1,0 +1,20 @@
+name = "umber-bike-punch"
+main = "src/worker.js"
+compatibility_date = "2026-12-13"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+
+[[kv_namespaces]]
+binding = "CHALLENGES"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[vars]
+RP_NAME = "Umber"
+RP_ID = "REPLACE_WITH_YOUR_WORKER_HOSTNAME"
+ORIGIN = "https://REPLACE_WITH_YOUR_WORKER_HOSTNAME"
+DATA_REPO = "vigneshsajeev123-cell/umber-data"
+DATA_FILE = "data.json"
+TIME_ZONE = "Asia/Kolkata"
