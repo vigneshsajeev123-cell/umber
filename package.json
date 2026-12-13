@@ -1,0 +1,8 @@
+{
+  "name": "umber-bike-punch",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy" },
+  "dependencies": { "@simplewebauthn/server": "^13.2.2" },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}
